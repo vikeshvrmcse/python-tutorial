@@ -1,0 +1,83 @@
+[
+	{
+		"annotations": {
+			"DIGIPIN": "3P9-6T3-7KFK",
+			"DMS": { "lat": "22° 21' 4.01328'' N", "lng": "78° 40' 3.87408'' E" },
+			"MGRS": "44QKK5981273550",
+			"Maidenhead": "ML92ii04dg",
+			"Mercator": { "x": 8757253.07, "y": 2537490.922 },
+			"OSM": {
+				"edit_url": "https://www.openstreetmap.org/edit?relation=304716#map=17/22.35111/78.66774",
+				"note_url": "https://www.openstreetmap.org/note/new#map=17/22.35111/78.66774&layers=N",
+				"url": "https://www.openstreetmap.org/?mlat=22.35111&mlon=78.66774#map=17/22.35111/78.66774"
+			},
+			"UN_M49": {
+				"regions": {
+					"ASIA": "142",
+					"IN": "356",
+					"SOUTHERN_ASIA": "034",
+					"WORLD": "001"
+				},
+				"statistical_groupings": ["LEDC"]
+			},
+			"callingcode": 91,
+			"currency": {
+				"alternate_symbols": ["Rs", "৳", "૱", "௹", "रु", "₨"],
+				"decimal_mark": ".",
+				"html_entity": "&#x20b9;",
+				"iso_code": "INR",
+				"iso_numeric": "356",
+				"name": "Indian Rupee",
+				"smallest_denomination": 50,
+				"subunit": "Paisa",
+				"subunit_to_unit": 100,
+				"symbol": "₹",
+				"symbol_first": 1,
+				"thousands_separator": ","
+			},
+			"flag": "🇮🇳",
+			"geohash": "tezznhuhemb94y00nqrq",
+			"qibla": 276.07,
+			"roadinfo": { "drive_on": "left", "speed_in": "km/h" },
+			"sun": {
+				"rise": {
+					"apparent": 1762563240,
+					"astronomical": 1762645080,
+					"civil": 1762561860,
+					"nautical": 1762560240
+				},
+				"set": {
+					"apparent": 1762603440,
+					"astronomical": 1762608000,
+					"civil": 1762604820,
+					"nautical": 1762606440
+				}
+			},
+			"timezone": {
+				"name": "Asia/Kolkata",
+				"now_in_dst": 0,
+				"offset_sec": 19800,
+				"offset_string": "+0530",
+				"short_name": "IST"
+			},
+			"what3words": { "words": "dryness.herbalists.unceasingly" },
+			"wikidata": "Q668"
+		},
+		"bounds": {
+			"northeast": { "lat": 35.6745457, "lng": 97.3950905 },
+			"southwest": { "lat": 6.5531169, "lng": 67.9544415 }
+		},
+		"components": {
+			"ISO_3166-1_alpha-2": "IN",
+			"ISO_3166-1_alpha-3": "IND",
+			"_category": "place",
+			"_type": "country",
+			"continent": "Asia",
+			"country": "India",
+			"country_code": "in"
+		},
+		"confidence": 1,
+		"formatted": "India",
+		"geometry": { "lat": 22.3511148, "lng": 78.6677428 }
+	}
+]

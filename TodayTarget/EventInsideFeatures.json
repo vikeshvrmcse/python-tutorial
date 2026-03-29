@@ -1,0 +1,186 @@
+{
+  "event_categories": [
+    {
+      "category": "Marriage & Family Events",
+      "events": [
+        {
+          "name": "Wedding",
+          "usage": "Celebration of marriage",
+          "type_of_people": ["Family", "Relatives", "Friends", "Guests"],
+          "equipment_tools": ["Stage", "Lighting", "Sound System", "Projector", "Seating", "Dining Tables", "Decorations", "Flower Arrangements", "Photobooth", "Generator Backup", "Tent / Canopy if outdoor"],
+          "food_drinks": {
+            "breakfast": ["Tea / Coffee", "Pastries", "Fruit Juice"],
+            "snacks": ["Samosa", "Paneer Tikka", "Spring Rolls", "Chaat"],
+            "main_course": ["Indian Veg/Non-Veg Thali", "Biryani", "Paneer Dishes", "Dal / Curry", "Rice / Roti / Naan"],
+            "desserts": ["Gulab Jamun", "Rasmalai", "Cake", "Ice Cream"],
+            "beverages": ["Soft Drinks", "Mocktails", "Water", "Juices"]
+          },
+          "services": ["Catering Staff", "Photography / Videography", "Security", "Transport / Parking Assistance", "Makeup Artist for bride/groom"]
+        },
+        {
+          "name": "Engagement",
+          "usage": "Formal ceremony for exchanging rings",
+          "type_of_people": ["Family", "Close Relatives", "Friends"],
+          "equipment_tools": ["Stage", "Lighting", "Seating", "Decorations", "Photography", "Podium"],
+          "food_drinks": {
+            "breakfast": ["Tea / Coffee", "Mini Pastries"],
+            "snacks": ["Finger Sandwiches", "Chaat", "Pakoras"],
+            "main_course": ["Veg Curries", "Paneer / Rice Dishes", "Roti / Naan"],
+            "desserts": ["Gulab Jamun", "Pastry", "Cake"],
+            "beverages": ["Soft Drinks", "Juices"]
+          },
+          "services": ["Catering Staff", "Photography / Videography", "Transport Assistance"]
+        },
+        {
+          "name": "Reception",
+          "usage": "Post-wedding party to meet extended guests",
+          "type_of_people": ["Friends", "Colleagues", "Relatives", "Community Members"],
+          "equipment_tools": ["Stage", "DJ / Sound System", "Lighting", "Decorations", "Dining Tables", "Seating", "Photobooth", "Backdrop Design"],
+          "food_drinks": {
+            "snacks": ["Canapés", "Mini Veg/Non-Veg Rolls", "Nachos"],
+            "main_course": ["Biryani", "Paneer / Vegetable Curries", "Chicken / Fish Dishes", "Rice / Naan / Roti"],
+            "desserts": ["Cake", "Gulab Jamun", "Pastries", "Ice Cream"],
+            "beverages": ["Soft Drinks", "Mocktails", "Tea / Coffee"]
+          },
+          "services": ["DJ", "Catering Staff", "Photography / Videography", "Security", "Valet Parking", "Stage Performers"]
+        },
+        {
+          "name": "Haldi Ceremony",
+          "usage": "Pre-wedding ritual with turmeric application",
+          "type_of_people": ["Close Family", "Friends"],
+          "equipment_tools": ["Seating Mats", "Haldi / Turmeric", "Decorations", "Photography", "Fans / Air Conditioning"],
+          "food_drinks": {
+            "snacks": ["Samosa", "Chaat"],
+            "beverages": ["Tea / Coffee", "Juices"]
+          },
+          "services": ["Catering Staff", "Photography"]
+        },
+        {
+          "name": "Mehendi Ceremony",
+          "usage": "Bride and guests apply henna",
+          "type_of_people": ["Family", "Friends"],
+          "equipment_tools": ["Seating", "Mehendi Artists", "Decorations", "Music System", "Photography"],
+          "food_drinks": {
+            "snacks": ["Chaat", "Pakoras", "Spring Rolls"],
+            "main_course": ["Veg Curry", "Rice", "Roti / Naan"],
+            "desserts": ["Gulab Jamun", "Rasmalai", "Cake"],
+            "beverages": ["Soft Drinks", "Juices"]
+          },
+          "services": ["Catering Staff", "Mehendi Artist", "Photography"]
+        },
+        {
+          "name": "Sangeet Night",
+          "usage": "Dance and music night before wedding",
+          "type_of_people": ["Family", "Friends", "Guests"],
+          "equipment_tools": ["DJ / Sound System", "Dance Floor", "Lighting", "Stage", "Decorations", "Seating", "Photobooth"],
+          "food_drinks": {
+            "snacks": ["Finger Foods", "Veg / Non-Veg Rolls", "Mini Sandwiches"],
+            "beverages": ["Soft Drinks", "Juices", "Mocktails"],
+            "desserts": ["Cake", "Ice Cream", "Pastries"]
+          },
+          "services": ["DJ", "Catering Staff", "Photography / Videography"]
+        },
+        {
+          "name": "Birthday Party",
+          "usage": "Celebrate birthday of a person",
+          "type_of_people": ["Family", "Friends", "Guests", "Colleagues"],
+          "equipment_tools": ["Cake Table", "Decorations", "Sound System", "Photobooth", "Seating", "Stage (optional)"],
+          "food_drinks": {
+            "snacks": ["Chips", "Finger Sandwiches", "Pakoras", "Mini Pizzas"],
+            "main_course": ["Veg / Non-Veg Buffet", "Rice / Curry / Naan"],
+            "desserts": ["Birthday Cake", "Ice Cream", "Pastries"],
+            "beverages": ["Soft Drinks", "Juices", "Water", "Tea / Coffee"]
+          },
+          "services": ["Catering Staff", "Photographer / Videographer", "DJ / Music System"]
+        },
+        {
+          "name": "Baby Shower",
+          "usage": "Celebrate upcoming birth of a child",
+          "type_of_people": ["Close Family", "Friends"],
+          "equipment_tools": ["Decorations", "Games Setup", "Seating", "Gift Table", "Photography"],
+          "food_drinks": {
+            "snacks": ["Finger Foods", "Mini Sandwiches", "Fruit Platter"],
+            "main_course": ["Veg Buffet", "Light Curries", "Rice / Roti"],
+            "desserts": ["Cake", "Pastries", "Traditional Sweets"],
+            "beverages": ["Juices", "Soft Drinks", "Tea / Coffee", "Mocktails"]
+          },
+          "services": ["Catering Staff", "Photography / Videography"]
+        }
+      ]
+    },
+    {
+      "category": "Party & Entertainment",
+      "events": [
+        {
+          "name": "DJ Night",
+          "usage": "Dance party with DJ music",
+          "type_of_people": ["Young Adults", "Friends", "Club-Goers"],
+          "equipment_tools": ["DJ Console", "Speakers", "Lighting / Lasers", "Dance Floor", "Fog Machines", "Seating", "Stage"],
+          "food_drinks": {
+            "snacks": ["Finger Foods", "Chips", "Veg / Non-Veg Rolls", "Mini Sandwiches"],
+            "beverages": ["Mocktails", "Soft Drinks", "Water", "Juices"],
+            "desserts": ["Cupcakes", "Chocolate Fountain"]
+          },
+          "services": ["DJ / Music Operator", "Security", "Catering Staff"]
+        },
+        {
+          "name": "Garba Night",
+          "usage": "Traditional folk dance night",
+          "type_of_people": ["Adults", "Family", "Community Members"],
+          "equipment_tools": ["Sound System", "Dandiya Sticks", "Stage", "Lighting", "Decorations", "Seating"],
+          "food_drinks": {
+            "snacks": ["Farsan", "Chaat", "Mini Sandwiches"],
+            "beverages": ["Soft Drinks", "Juices", "Water"],
+            "desserts": ["Traditional Sweets", "Cake"]
+          },
+          "services": ["Music Operator", "Catering Staff"]
+        },
+        {
+          "name": "Live Music Night",
+          "usage": "Live performance by singers/bands",
+          "type_of_people": ["Music Lovers", "General Public"],
+          "equipment_tools": ["Stage", "Microphones", "Sound System", "Lighting", "Seating", "Instruments"],
+          "food_drinks": {
+            "snacks": ["Finger Foods", "Chips", "Veg Rolls"],
+            "beverages": ["Soft Drinks", "Juices", "Tea / Coffee"],
+            "desserts": ["Cake", "Pastries", "Ice Cream"]
+          },
+          "services": ["Catering Staff", "Photographer", "Music Operator"]
+        }
+      ]
+    },
+    {
+      "category": "Corporate & Professional",
+      "events": [
+        {
+          "name": "Conference",
+          "usage": "Formal meeting or seminar",
+          "type_of_people": ["Employees", "Executives", "Industry Professionals"],
+          "equipment_tools": ["Projector", "Sound System", "Stage", "Podium", "Chairs / Tables", "Microphones", "Lighting", "Whiteboards"],
+          "food_drinks": {
+            "breakfast": ["Tea / Coffee", "Pastries", "Juice"],
+            "snacks": ["Cookies", "Biscuits", "Fruit"],
+            "main_course": ["Veg / Non-Veg Buffet", "Rice / Roti", "Paneer / Curry"],
+            "desserts": ["Cake", "Pastries"],
+            "beverages": ["Water", "Soft Drinks", "Tea / Coffee"]
+          },
+          "services": ["Catering Staff", "AV Technician", "Photography / Videography", "Event Coordinator"]
+        },
+        {
+          "name": "Workshop",
+          "usage": "Training or skill development session",
+          "type_of_people": ["Employees", "Students", "Professionals"],
+          "equipment_tools": ["Projector", "Whiteboards", "Markers", "Seating", "Training Material", "Sound System"],
+          "food_drinks": {
+            "breakfast": ["Tea / Coffee", "Pastries", "Juice"],
+            "snacks": ["Cookies", "Biscuits", "Fruit"],
+            "main_course": ["Light Veg Buffet", "Rice / Roti"],
+            "desserts": ["Cake", "Pastries"],
+            "beverages": ["Water", "Soft Drinks", "Tea / Coffee"]
+          },
+          "services": ["Catering Staff", "AV Technician", "Event Coordinator"]
+        }
+      ]
+    }
+  ]
+}

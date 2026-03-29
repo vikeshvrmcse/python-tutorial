@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Free Hindi / Indian English TTS</title>
+</head>
+<body>
+
+<h2>Free Indian Hindi & English Text-to-Speech</h2>
+
+<textarea id="text" rows="5" cols="50" placeholder="Type Hindi or English text here..."></textarea>
+<br><br>
+
+<select id="lang">
+  <option value="hi-IN">Hindi (India)</option>
+  <option value="en-IN">English (India)</option>
+</select>
+
+<br><br>
+
+<button onclick="playTTS()">Play</button>
+<button onclick="downloadTTS()">Download</button>
+
+<audio id="player" controls></audio>
+
+<script>
+function getTTSUrl(text, lang) {
+  const encoded = encodeURIComponent(text);
+  return `https://translate.google.com/translate_tts?ie=UTF-8&q=${encoded}&tl=${lang}&client=tw-ob`;
+}
+
+function playTTS() {
+  const text = document.getElementById("text").value;
+  const lang = document.getElementById("lang").value;
+
+  const url = getTTSUrl(text, lang);
+  document.getElementById("player").src = url;
+}
+
+function downloadTTS() {
+  const text = document.getElementById("text").value;
+  const lang = document.getElementById("lang").value;
+
+  const url = getTTSUrl(text, lang);
+
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "speech.mp3";
+  a.click();
+}
+</script>
+
+</body>
+</html>

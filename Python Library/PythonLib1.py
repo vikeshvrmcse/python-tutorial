@@ -1,0 +1,1 @@
+print("Library in Python : Python library is collection of function and methods that allow you to perform many action without writing your code.")

@@ -1,0 +1,189 @@
+{
+  "event_categories": [
+    {
+      "category": "Marriage & Family Events",
+      "events": [
+        {
+          "name": "Wedding",
+          "usage": "Celebration of marriage",
+          "type_of_people": ["Family", "Relatives", "Friends", "Guests"],
+          "tools_equipment": ["Stage", "Lighting", "Sound System", "Projector", "Seating Arrangements", "Dining Tables", "Decorations", "Flower Arrangements"]
+        },
+        {
+          "name": "Engagement",
+          "usage": "Formal ceremony for exchanging rings",
+          "type_of_people": ["Family", "Close Relatives", "Friends"],
+          "tools_equipment": ["Stage", "Lighting", "Seating", "Decorations", "Photography"]
+        },
+        {
+          "name": "Reception",
+          "usage": "Post-wedding party to meet extended guests",
+          "type_of_people": ["Friends", "Colleagues", "Relatives", "Community Members"],
+          "tools_equipment": ["Stage", "DJ / Sound System", "Lighting", "Decorations", "Dining Tables", "Photobooth"]
+        },
+        {
+          "name": "Haldi Ceremony",
+          "usage": "Pre-wedding ritual with turmeric application",
+          "type_of_people": ["Close Family", "Friends"],
+          "tools_equipment": ["Seating Mats", "Haldi / Turmeric", "Decorations", "Photography"]
+        },
+        {
+          "name": "Mehendi Ceremony",
+          "usage": "Bride and guests apply henna",
+          "type_of_people": ["Family", "Friends"],
+          "tools_equipment": ["Seating", "Mehendi Artists", "Decorations", "Music System", "Photography"]
+        },
+        {
+          "name": "Sangeet Night",
+          "usage": "Dance and music night before wedding",
+          "type_of_people": ["Family", "Friends", "Guests"],
+          "tools_equipment": ["DJ / Sound System", "Dance Floor", "Lighting", "Stage", "Decorations", "Photography"]
+        },
+        {
+          "name": "Birthday Party",
+          "usage": "Celebrate birthday of a person",
+          "type_of_people": ["Family", "Friends", "Guests", "Colleagues"],
+          "tools_equipment": ["Cake", "Decorations", "Music System", "Photobooth", "Seating", "Tables"]
+        },
+        {
+          "name": "Baby Shower",
+          "usage": "Celebrate upcoming birth of a child",
+          "type_of_people": ["Close Family", "Friends"],
+          "tools_equipment": ["Decorations", "Games Setup", "Seating", "Gift Table", "Photography"]
+        }
+      ]
+    },
+    {
+      "category": "Party & Entertainment",
+      "events": [
+        {
+          "name": "DJ Night",
+          "usage": "Dance party with DJ music",
+          "type_of_people": ["Young Adults", "Friends", "Club-Goers"],
+          "tools_equipment": ["DJ Console", "Speakers", "Lighting / Lasers", "Dance Floor", "Fog Machines", "Seating"]
+        },
+        {
+          "name": "Dance Party",
+          "usage": "General dance gathering",
+          "type_of_people": ["Youth", "Friends", "Community Members"],
+          "tools_equipment": ["Sound System", "Lighting", "Dance Floor", "Stage", "Seating"]
+        },
+        {
+          "name": "Garba Night",
+          "usage": "Traditional folk dance night",
+          "type_of_people": ["Adults", "Family", "Community Members"],
+          "tools_equipment": ["Sound System", "Dandiya Sticks", "Stage", "Lighting", "Decorations"]
+        },
+        {
+          "name": "Live Music Night",
+          "usage": "Live performance by singers/bands",
+          "type_of_people": ["Music Lovers", "General Public"],
+          "tools_equipment": ["Stage", "Microphones", "Sound System", "Lighting", "Seating", "Instruments"]
+        }
+      ]
+    },
+    {
+      "category": "Corporate & Professional",
+      "events": [
+        {
+          "name": "Conference",
+          "usage": "Formal meeting or seminar",
+          "type_of_people": ["Employees", "Executives", "Industry Professionals"],
+          "tools_equipment": ["Projector", "Sound System", "Stage", "Podium", "Chairs / Tables", "Microphones"]
+        },
+        {
+          "name": "Workshop",
+          "usage": "Training or skill development session",
+          "type_of_people": ["Employees", "Students", "Professionals"],
+          "tools_equipment": ["Projector", "Whiteboards", "Markers", "Seating", "Training Material", "Sound System"]
+        },
+        {
+          "name": "Product Launch",
+          "usage": "Introduction of new product/service",
+          "type_of_people": ["Executives", "Media", "Customers", "Investors"],
+          "tools_equipment": ["Stage", "Projector / LED Screen", "Sound System", "Lighting", "Decorations", "Photographers", "Seating"]
+        }
+      ]
+    },
+    {
+      "category": "Social & Community",
+      "events": [
+        {
+          "name": "Cultural Program",
+          "usage": "Community cultural gathering",
+          "type_of_people": ["Community Members", "Family", "Guests"],
+          "tools_equipment": ["Stage", "Lighting", "Sound System", "Decorations", "Seating"]
+        },
+        {
+          "name": "Drama / Skit Show",
+          "usage": "Stage performance of play/skit",
+          "type_of_people": ["Students", "Community Members", "Audience"],
+          "tools_equipment": ["Stage", "Lighting", "Sound System", "Props", "Seating"]
+        },
+        {
+          "name": "Felicitation Ceremony",
+          "usage": "Honoring someone",
+          "type_of_people": ["Guests", "Awardees", "Community Members"],
+          "tools_equipment": ["Stage", "Podium", "Microphones", "Seating", "Certificates / Trophies"]
+        }
+      ]
+    },
+    {
+      "category": "Kids & Students",
+      "events": [
+        {
+          "name": "Kids Birthday Party",
+          "usage": "Birthday celebration for children",
+          "type_of_people": ["Children", "Family", "Friends"],
+          "tools_equipment": ["Cake", "Decorations", "Games", "Seating", "Music System", "Photobooth"]
+        },
+        {
+          "name": "School Annual Day",
+          "usage": "School performance & celebration",
+          "type_of_people": ["Students", "Teachers", "Parents"],
+          "tools_equipment": ["Stage", "Lighting", "Sound System", "Seating", "Projector", "Props"]
+        },
+        {
+          "name": "Fancy Dress / Talent Show",
+          "usage": "Showcase student talents",
+          "type_of_people": ["Students", "Teachers", "Parents"],
+          "tools_equipment": ["Stage", "Lighting", "Sound System", "Costumes", "Props", "Seating"]
+        }
+      ]
+    },
+    {
+      "category": "Exhibition & Lifestyle",
+      "events": [
+        {
+          "name": "Fashion Show",
+          "usage": "Display of designer clothes",
+          "type_of_people": ["Fashion Enthusiasts", "Designers", "Audience"],
+          "tools_equipment": ["Ramp", "Lighting", "Sound System", "Backstage Area", "Seating"]
+        },
+        {
+          "name": "Art Exhibition",
+          "usage": "Showcase of artwork",
+          "type_of_people": ["Artists", "Visitors", "Collectors"],
+          "tools_equipment": ["Display Stands", "Lighting", "Seating", "Signage", "Audio Guide"]
+        }
+      ]
+    },
+    {
+      "category": "Government & NGO",
+      "events": [
+        {
+          "name": "Awareness Program",
+          "usage": "Educate public about topics",
+          "type_of_people": ["Community Members", "Officials", "Volunteers"],
+          "tools_equipment": ["Stage", "Projector", "Sound System", "Chairs / Tables", "Pamphlets / Posters"]
+        },
+        {
+          "name": "Health / Blood Donation Camp",
+          "usage": "Provide health services / collect blood",
+          "type_of_people": ["Volunteers", "Doctors", "Public Participants"],
+          "tools_equipment": ["Medical Equipment", "Tables / Chairs", "Tents", "Sound System", "First Aid Kits"]
+        }
+      ]
+    }
+  ]
+}

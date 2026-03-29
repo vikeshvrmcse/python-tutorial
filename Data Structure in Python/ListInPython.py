@@ -1,0 +1,27 @@
+print("List in Python : List is an ordered collection of elements enclosed within [].")
+print("List are mutable")
+list1=[12,12.34,True,False,"Vikesh",'m',67+90j,56.7+76j,44-32j]
+print(list1)
+print(list1[0])
+print(list1[-1])
+print(list1[1:3])
+list2=[56,"hello",56+4j,43.2,'m']
+print(list2)
+list2[1]=44-44j
+print(list2)
+print(list2.pop(3))
+print(list2)
+print(list2.append("Mango"))
+print(list2)
+print(list2.reverse())
+print(list2)
+print(list2)
+print(list2.insert(3,"Bipin"))
+print(list2)
+print(list2.insert(0,56-44j))
+print(list2)
+list3=["Pear","Coconut","Orange","Apple","Banana"]
+print(list3.sort())
+print(list3)
+print(list3*3)
+print(list2+list3)

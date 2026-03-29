@@ -1,0 +1,100 @@
+{
+  "event_categories": [
+    {
+      "category": "Marriage & Family Events",
+      "events": [
+        "Wedding",
+        "Engagement",
+        "Reception",
+        "Haldi Ceremony",
+        "Mehendi Ceremony",
+        "Sangeet Night",
+        "Cocktail Party",
+        "Bachelor Party",
+        "Anniversary Celebration",
+        "Birthday Party",
+        "Baby Shower",
+        "Naming Ceremony (Naamkaran)",
+        "Housewarming Celebration",
+        "Family Get-Together"
+      ]
+    },
+    {
+      "category": "Party & Entertainment",
+      "events": [
+        "DJ Night",
+        "Dance Party",
+        "Garba Night",
+        "Live Music Night",
+        "Band Performance",
+        "Karaoke Night",
+        "New Year Party",
+        "Club Night",
+        "Bollywood Theme Party"
+      ]
+    },
+    {
+      "category": "Corporate & Professional",
+      "events": [
+        "Business Meeting",
+        "Corporate Seminar",
+        "Conference",
+        "Workshop",
+        "Training Session",
+        "Annual Business Meet",
+        "Award Ceremony",
+        "Product Launch",
+        "Press Conference",
+        "Corporate Lunch/Dinner",
+        "Team Building Event"
+      ]
+    },
+    {
+      "category": "Social & Community",
+      "events": [
+        "Cultural Program",
+        "Drama / Skit Show",
+        "Poetry Night / Mushayara",
+        "Community Gathering",
+        "Society Festival",
+        "Social Club Meetup",
+        "Felicitation Ceremony"
+      ]
+    },
+    {
+      "category": "Kids & Students",
+      "events": [
+        "Kids Birthday Party",
+        "School Annual Day",
+        "Fancy Dress Show",
+        "Magic Show",
+        "Puppet Show",
+        "Student Farewell",
+        "Orientation Program"
+      ]
+    },
+    {
+      "category": "Exhibition & Lifestyle",
+      "events": [
+        "Fashion Show",
+        "Art Exhibition",
+        "Clothing Exhibition",
+        "Home Decor Expo",
+        "Small Trade Expo",
+        "Photography Event / Photoshoot"
+      ]
+    },
+    {
+      "category": "Government & NGO",
+      "events": [
+        "Awareness Program",
+        "Blood Donation Camp",
+        "Health Camp",
+        "NGO Workshop",
+        "Public Announcement Event",
+        "Election Training",
+        "Community Welfare Event"
+      ]
+    }
+  ]
+}

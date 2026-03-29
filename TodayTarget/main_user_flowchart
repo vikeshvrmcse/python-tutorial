@@ -1,0 +1,20 @@
+digraph {
+	rankdir=LR size=10
+	Start [label=Start shape=ellipse]
+	Login [label=Login shape=box]
+	Register [label=Register shape=box]
+	Forgot [label="Forgot Password" shape=box]
+	OTP [label="OTP Verification" shape=box]
+	Client [label="Client Dashboard" fillcolor="#E6F7FF" shape=component style=filled]
+	Worker [label="Worker Dashboard" fillcolor="#FFF3E6" shape=component style=filled]
+	Admin [label="Admin Dashboard" fillcolor="#E6FFE6" shape=component style=filled]
+	Start -> Login
+	Start -> Register
+	Login -> OTP
+	Register -> OTP
+	Forgot -> OTP
+	OTP -> Client [label="Role: Client"]
+	OTP -> Worker [label="Role: Worker"]
+	OTP -> Admin [label="Role: Admin"]
+	Login -> Forgot [style=dashed]
+}

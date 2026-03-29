@@ -1,0 +1,18 @@
+import numpy as np
+a=np.zeros((1,2))
+print(a)
+print("===========zeros()============")
+b=np.zeros((5,5))
+print(b)
+print("===========full()============")
+c=np.full((4,4),6)
+print(c)
+print("===========arange()============")
+d=np.arange(4,10)
+print(d)
+aa=11
+e=np.arange(aa*2,100,14)
+print(e)
+print("===========random.randiint()============")
+f=np.random.randint(1,19,5)
+print(f)
